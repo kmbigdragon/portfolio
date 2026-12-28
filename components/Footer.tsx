@@ -61,7 +61,13 @@ const Footer = () => {
         </div>
 
         <p className="text-sm text-gray-400 text-center py-3">
-          © 2026 Kuan Min - Big DragoN. All rights reserved.
+          © 2026 Kuan Min - Big DragoN. All rights reserved.{" "}
+          <a
+            href="https://ithus.bigdragon.info.vn/privacy"
+            className="underline underline-offset-2 transition hover:text-white"
+          >
+            Privacy Policy
+          </a>
         </p>
       </div>
     </footer>
